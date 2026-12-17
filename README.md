@@ -8,6 +8,11 @@ A Flutter app that shows one question at a time, keeps score and displays a resu
 
 [▶ Watch the demo video](assets/week4.mp4)
 
+
+https://github.com/user-attachments/assets/6ed53fdd-13b3-436b-894c-379463699440
+
+
+
 ## Features
 
 - True / False questions with two large buttons
